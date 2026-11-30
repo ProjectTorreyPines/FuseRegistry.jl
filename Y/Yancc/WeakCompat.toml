@@ -1,2 +1,7 @@
 [0]
 ForwardDiff = ["0.10", "1"]
+
+["0.2-0"]
+CUDA = "6"
+CUDSS = "0.8"
+NCDatasets = "0.14"
