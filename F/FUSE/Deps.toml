@@ -151,3 +151,6 @@ SOLPSNN = "2249bde5-56eb-4cc4-a5e9-f29213b9e947"
 
 ["1.2.1-1"]
 CoordinateConventions = "7204ce3a-f536-43d2-be4a-fbed74e90d86"
+
+["1.2.2-1"]
+ModeLocking = "5e70283d-1540-41fb-887a-dc809e1bfac9"
