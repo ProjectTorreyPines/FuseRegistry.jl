@@ -1,2 +1,21 @@
-[0]
+["0-0.1"]
 ADIOS2 = "1.5.0-1"
+
+["0.2-0"]
+ADIOS2 = "1.6.0-1"
+AdaptiveArrayPools = "0.3.11-0.3"
+Dates = "1"
+DelimitedFiles = "1"
+DiscretePIDs = "1"
+FastInterpolations = "0.4.16-0.4"
+HDF5 = "0.17"
+LaTeXStrings = "1"
+LinearAlgebra = "1"
+Printf = "1"
+SimpleUnPack = "1"
+SparseArrays = "1"
+SpecialFunctions = "2"
+StaticArrays = "1"
+Statistics = "1"
+TimerOutputs = "1"
+julia = "1.10.0-1"
