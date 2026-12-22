@@ -26,6 +26,7 @@ description = "Registry of Julia packages related to FUSE.jl or IMASdd.jl"
 68b8b4ac-b179-4f07-8ae9-c1f1360acbca = { name = "ThermalSystemModels", path = "T/ThermalSystemModels" }
 6ce10167-d368-4c0e-af34-9787cdd175e5 = { name = "FiniteElementHermite", path = "F/FiniteElementHermite" }
 7204ce3a-f536-43d2-be4a-fbed74e90d86 = { name = "CoordinateConventions", path = "C/CoordinateConventions" }
+7fd5fda0-7b43-42f4-8313-044b2a2fa782 = { name = "KN1DJl", path = "K/KN1DJl" }
 804828d9-b4e9-4eca-b847-748d6c7bafa9 = { name = "MeshTools", path = "M/MeshTools" }
 8217f67a-9bf0-495c-a6dc-30c3fb73287a = { name = "PAM", path = "P/PAM" }
 8bcbec86-48c7-11ec-16a6-c1bc83299373 = { name = "QED", path = "Q/QED" }
